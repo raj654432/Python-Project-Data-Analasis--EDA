@@ -1,2 +1,4 @@
-# Python-Project-Data-Analasis--EDA
-Here's a concise GitHub project description under 300 characters:  "Analyzed sales data using Python (Pandas, Matplotlib, Seaborn) through data cleaning, EDA, and visualization. Identified customer segments by state, age, gender, and occupation, and uncovered top-selling products to support inventory planning and improve sales."
+# Python_Diwali_Sales_Analysis
+Python project for beginners- Analyze Diwali sales data to improve customer experience and sales
+
+## Watch complete tutorial video: https://www.youtube.com/watch?v=KgCgpCIOkIs
